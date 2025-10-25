@@ -28,7 +28,7 @@ const DaftarSiswa = () => {
         Loading...
       </div>
     );
-
+////fungsi delet cuy
   const deleteSiswa = async (id) => {
     if (window.confirm("Apakah Anda yakin ingin menghapus data ini?")) {
       await axios.delete(`http://localhost:8000/siswa/${id}`);
